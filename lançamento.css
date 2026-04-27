@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+  
+}
+
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: black
+}
+
+div{
+  width: 80px;
+}
+
+nav {
+    gap: 40px; 
+    display: flex;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+nav a{
+    text-decoration: none;
+    color: #1b84ec;
+    font-weight: 600;
+    transition: 0.3s;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+
+}
+
+  .Biribinha {
+    width: 600px;
+    font-size: 20px;
+    text-align: center;
+  }
+
+nav a:hover{
+    color: rgb(136, 190, 235)
+}
+
+
+header img{
+    width: 100% ;
+    transition: 0.5s;
+}
+
+img{
+    transition: 0.5s;
+}
+
+
+main{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px
+}
+
+.informacoes {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    flex-direction: column;
+}
+
+.classe1 {
+    display: flex;
+    gap: 20px;
+    width: 100%;  
+    align-items: center;
+}
+
+.rangertodas {
+    width: 250px;
+    color: #070047;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.infopng{
+    width: 25px;
+    height: 25px;
+}
+
+.checkbox {
+    transform: scale(1.5);
+    cursor: pointer;
+}
+
+
+.preco {
+    display: block;
+    font-size: 14px;
+}
+
+
+.Separar{
+    display: flex;
+    gap: 60px;
+}
+
+  video{
+   width: 100%; 
+  }
+
+.botao{
+     text-align: center;
+     margin: 20px; 
+     justify-content: center;
+     display: flex;
+}
+
+button {
+    background: #070047;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #1b84ec;
+}
+
+footer{
+background-color: black;
+margin-top: 30px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px;
+flex-direction: column;
+}
+
+.Jamal{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.copyright{
+    color: white;
+    font-size: 15px;
+}
+
+
+footer img {
+    width: 80px;
+}
+
+footer a img {
+    width: 40px;
+}
+
+.rodape {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+
+@media (max-width: 800px) {
+    header {
+        padding: 10px 20px;
+    }
+
+
+    header div {
+        width: 70px;
+    }
+
+    nav {
+        position: absolute;
+        left: 65%;
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+
+    .Separar {
+         flex-direction: column;
+    }
+    
+    .Biribinha{
+        width: 300px;
+    }
+
+      footer {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .rodape {
+        justify-content: center;
+        display: flex;
+    }
+
+    footer a img {
+        width: 30px;
+    }
+
+    footer > img { 
+        width: 60px;
+    }
+
+    .copyright {
+        position: static;
+        transform: none;
+        text-align: center;
+        font-size: 12px;
+    }
+}
