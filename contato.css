@@ -58,7 +58,7 @@
 
     
     .imagem img {
-        width: 500px;
+        width: 400px;
         transition: 0.3s;
     }
 
@@ -203,5 +203,9 @@ flex-direction: column;
     .container {
         flex-direction: column;
     }
+    .imagem img {
+        width: 100%;
+        transition: 0.3s;
+    }   
 
 }
